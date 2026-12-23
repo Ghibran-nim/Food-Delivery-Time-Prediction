@@ -1,0 +1,71 @@
+{
+  "cv": {
+    "Tebakan rata-rata": {
+      "MAE": 17.920046875000004,
+      "RMSE": 22.304210053996812,
+      "R2": -0.003539121480969909
+    },
+    "Regresi, jarak saja": {
+      "MAE": 10.360337995611985,
+      "RMSE": 14.092054038548511,
+      "R2": 0.5994015963867217
+    },
+    "Regresi linear saja": {
+      "MAE": 6.793884191909185,
+      "RMSE": 11.058198140523439,
+      "R2": 0.7533226074239956
+    },
+    "Regresi linear + GA (sistem)": {
+      "MAE": 6.528020413526962,
+      "RMSE": 11.011494693796712,
+      "R2": 0.7554018532388662
+    }
+  },
+  "uji": {
+    "Tebakan rata-rata": {
+      "MAE": 17.50145,
+      "RMSE": 21.23240569418595,
+      "R2": -0.005774031253919842
+    },
+    "Regresi, jarak saja": {
+      "MAE": 9.580954148917813,
+      "RMSE": 12.576246151884975,
+      "R2": 0.6471386683659509
+    },
+    "Regresi linear saja": {
+      "MAE": 6.0650269499698455,
+      "RMSE": 8.964297380044504,
+      "R2": 0.8207188946674332
+    },
+    "Regresi linear + GA (sistem)": {
+      "MAE": 5.9856173885057515,
+      "RMSE": 9.027390405108951,
+      "R2": 0.8181863607689984
+    }
+  },
+  "rentang_80": {
+    "bawah": -9.32797006087644,
+    "atas": 9.931329169003078,
+    "cakupan_uji": 0.805
+  },
+  "koefisien": {
+    "Distance_km": 17.57201040652754,
+    "Preparation_Time_min": 7.140331509866156,
+    "Courier_Experience_yrs": -1.8777718376879489,
+    "Traffic_Level": 5.022119390181762,
+    "Weather_Foggy": 5.535504200961298,
+    "Weather_Rainy": 4.374381710136875,
+    "Weather_Snowy": 10.64432100624427,
+    "Weather_Windy": 2.6904820405184457,
+    "Time_of_Day_Afternoon": 0.0035990234807121383,
+    "Time_of_Day_Evening": -0.042473727153351216,
+    "Time_of_Day_Night": -0.8409187489110388,
+    "Vehicle_Type_Car": -0.3675611226814768,
+    "Vehicle_Type_Scooter": -0.6139267997137176
+  },
+  "simpangan_baku_numerik": {
+    "Distance_km": 5.722320328983689,
+    "Preparation_Time_min": 7.223000480236728,
+    "Courier_Experience_yrs": 2.9010167937293985
+  }
+}
